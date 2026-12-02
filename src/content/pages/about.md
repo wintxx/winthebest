@@ -38,6 +38,14 @@ Security advisories I've been credited for as part of independent vulnerability 
 |----|----------|---------|-------------|
 | [GHSA-f4rj-vqq4-wvg4](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-f4rj-vqq4-wvg4) | **Moderate** | Notepad++ ≤ v8.9.6.4 | `shortcuts.xml` Macro HMAC Bypass — enables conditional elevated command execution. Co-discovered with **Enrique de Clerck**. Patched in v8.9.7. |
 
+## Talks / Speaking
+
+Conferences and community talks.
+
+| Event | Date & Location | Talk | Slides |
+|-------|-----------------|------|--------|
+| **Security BSides Perú 2026** | Oct 24, 2026 · Lima, Peru | *"Lo que la IA SÍ resuelve en Red Team y lo que todavía NO"* | [Canva](https://canva.link/tebg6wsh5u07b71) |
+
 ## What will you find here?
 
 On this blog, I'll be posting my machine writeups, certification exam experiences, research, tool articles, and more. My goal is to document my learning journey and share useful technical content with others who are passionate about this field.
